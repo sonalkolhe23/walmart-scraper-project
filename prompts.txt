@@ -1,0 +1,36 @@
+AI Tool Prompts Used During Project Development
+Tool: Claude (claude.ai) by Anthropic
+Model: Claude Sonnet 4.6
+
+1. "My scraper hits Walmart and gets HTTP 200 but saves an empty HTML
+   file with no products in it. I checked the HTML and there are no
+   div tags with product info at all. Is Walmart hiding the data
+   or am I doing something wrong with BeautifulSoup?"
+
+2. "I want to scrape Walmart for a university project but I keep
+   getting blocked. My professor said to use MongoDB and show business
+   insights like rankings and averages. What is the most legitimate
+   way to get Walmart product data including price, rating and reviews
+   without getting blocked?"
+
+3. "SerpApi is returning results but some products have no price —
+   just None. If I store None in MongoDB and later try to calculate
+   average price it will break. How do I handle missing prices before
+   inserting into MongoDB?"
+
+4.I have built a Walmart product scraper in Python. Here is my project structure:
+
+scraper.py — connects to SerpApi, searches Walmart by category, cleans the price field, and inserts products into MongoDB Atlas collection called products inside database walmart_db
+analysis.py — runs pymongo aggregation pipelines to compute count, average price, average rating, sum of reviews and ranking by category, saves result to a second collection called analysis_report
+requirements.txt — lists requests, pymongo, google-search-results
+
+Each product document in MongoDB has these fields: name, category, price_usd, rating, reviews, in_stock, free_ship, seller, url, scraped_at
+Generate a README.md that includes project title, business objective, tech stack, folder structure, step by step setup instructions, how to run both scripts in order, and a sample MongoDB document.
+
+
+
+
+
+
+
+
